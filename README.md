@@ -10,7 +10,7 @@ See what's filling up your drive, on a clear map of your files and folders. Ever
 
 ### 📱 Track
 
-Track your workouts and see your progress over time. Open source.
+Track your workouts and see your progress over time.
 
 [Get Track](https://github.com/vidgame/Track)
 
