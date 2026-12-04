@@ -8,11 +8,11 @@ See what's filling up your drive, on a clear map of your files and folders. Ever
 
 [Get Octet](https://github.com/vidgame/octet)
 
-### 📱 Tracks
+### 📱 Track
 
-Track your workouts and see your progress over time. Source code coming in the next few days.
+Track your workouts and see your progress over time. Open source.
 
-[Download Tracks](https://github.com/vidgame/Tracks/releases)
+[Get Track](https://github.com/vidgame/Track)
 
 ### 🚌 LETEC+
 
